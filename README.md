@@ -85,3 +85,40 @@ This project is [MIT](https://opensource.org/licenses/MIT) licensed.
 <p align="center">
   Built with ❤️ for Siraj Shaikh
 </p>
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/juzer09jawadwala-source/siraj-shaikh-portfolio.git
+cd siraj-shaikh-portfolio
+npx serve .
+```
+
+## Component Demonstrations
+
+Key UI components and modules included in this repository:
+
+- `components/animated-modal-demo.tsx`
+- `components/ui/animated-modal.tsx`
+- `components/ui/demo.tsx`
+- `components/ui/gooey-search.tsx`
+- `components/ui/magnetic-buttons-demo.tsx`
+- `components/ui/magnetic-effect.tsx`
+- `components/ui/testimonial-v2.tsx`
+
+**Usage Example:**
+```tsx
+// Import and mount any component from its module path, e.g.:
+import Component from "./components/animated-modal-demo";
+
+export function Demo() {
+  return <Component />;
+}
+```
+> Run the local dev server (`Installation` above) to explore all interactive component states in the browser.
+
+## Development Roadmap
+
+Planned features and open-source milestones are tracked in [ROADMAP.md](./ROADMAP.md).
